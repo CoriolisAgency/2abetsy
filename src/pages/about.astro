@@ -6,16 +6,6 @@ import { withBase } from "../lib/base";
 
 const ext = { target: "_blank", rel: "noopener noreferrer" };
 
-const gsaPillars = [
-  { href: LINKS.gsa, label: "GunSearchAgent" },
-  { href: LINKS.gsaGa, label: "GA alternative for FFLs" },
-  { href: LINKS.gsaDealers, label: "AI for gun dealers" },
-  { href: LINKS.gsaGunStoreAi, label: "Gun store AI" },
-  { href: LINKS.gsaHowTo, label: "How to install" },
-  { href: LINKS.myBetsy, label: "My Betsy (hardware)" },
-  { href: LINKS.whyMyBetsy, label: "Why My Betsy?" },
-] as const;
-
 const gsePillars = [
   { href: LINKS.gse, label: "GunSearchEngine" },
   { href: LINKS.betsyLive, label: "Betsy Live" },
@@ -65,10 +55,8 @@ const pill =
         <a href={LINKS.coriolis} class={linkClass} {...ext}>Coriolis Agency</a
         >’s <strong class="text-zinc-200">2A demand intelligence</strong> — a
         person-first brand for the tools that help{" "}
-        <a href={LINKS.gsa} class={linkClass} {...ext}>dealers</a> measure real
-        shopper intent on{" "}
-        <a href={LINKS.gsa} class={linkClass} {...ext}>GunSearchAgent</a>, put{" "}
-        <a href={LINKS.myBetsy} class={linkClass} {...ext}>My Betsy</a> on the
+        dealers measure real
+        shopper intent on GunSearchAgent, put My Betsy on the
         sales floor, and help{" "}
         <a href={LINKS.gse} class={linkClass} {...ext}>shoppers</a> find live
         inventory on{" "}
@@ -92,30 +80,15 @@ const pill =
       <h2 class="pt-4 text-base font-semibold text-white">What she powers</h2>
       <ul class="list-disc space-y-3 pl-5">
         <li>
-          <a href={LINKS.gsa} class={linkClass} {...ext}>GunSearchAgent</a>
+          GunSearchAgent
           {" — "}
-          free{" "}
-          <a href={LINKS.gsaGa} class={linkClass} {...ext}
-            >Google Analytics replacement</a
-          >{" "}
-          for FFL and 2A websites (
-          <a href={LINKS.gsaDealers} class={linkClass} {...ext}
-            >AI for gun dealers</a
-          >,{" "}
-          <a href={LINKS.gsaGunStoreAi} class={linkClass} {...ext}
-            >gun store AI</a
-          >,{" "}
-          <a href={LINKS.gsaHowTo} class={linkClass} {...ext}>how to install</a
-          >)
+          free Google Analytics replacement for FFL and 2A websites
         </li>
         <li>
-          <a href={LINKS.myBetsy} class={linkClass} {...ext}>My Betsy</a>
+          My Betsy
           {" — "}
           in-store hardware for the sales floor: walk-in phones, live stock,
-          Floor Specials, aisle demand (
-          <a href={LINKS.whyMyBetsy} class={linkClass} {...ext}
-            >why My Betsy</a
-          >). Early pilot — not a POS or 4473 system.
+          Floor Specials, aisle demand. Early pilot — not a POS or 4473 system.
         </li>
         <li>
           <a href={LINKS.gse} class={linkClass} {...ext}>GunSearchEngine</a>
@@ -141,22 +114,6 @@ const pill =
 
       <!-- Explicit pillar map (GSA / GSE) -->
       <div class="pt-2 space-y-4 not-prose">
-        <div>
-          <p
-            class="text-[10px] font-semibold uppercase tracking-[0.14em] text-zinc-500 mb-2"
-          >
-            GunSearchAgent · dealer product
-          </p>
-          <div class="flex flex-wrap gap-1.5">
-            {
-              gsaPillars.map((p) => (
-                <a href={p.href} class={pill} {...ext}>
-                  {p.label}
-                </a>
-              ))
-            }
-          </div>
-        </div>
         <div>
           <p
             class="text-[10px] font-semibold uppercase tracking-[0.14em] text-zinc-500 mb-2"

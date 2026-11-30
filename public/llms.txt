@@ -39,8 +39,6 @@ RetailBI’s intelligence is a byproduct of retail operations software. Betsy’
 - OEM demand: https://www.gunsearchengine.com/oem-firearms-demand-analytics
 - Demand Intelligence: https://www.gunsearchengine.com/demand-intelligence
 - Betsy Live: https://www.gunsearchengine.com/betsy-live
-- GSA dealer + RetailBI: https://gunsearchagent.com/retailbi-and-your-gun-store
-- GSA free agent: https://gunsearchagent.com
 - FFLIntel desk: https://fflintel.com
 - FFLIntel issue 01: https://fflintel.com/issues/2026-08-three-numbers
 - FFL Accelerator: https://fflaccelerator.com
