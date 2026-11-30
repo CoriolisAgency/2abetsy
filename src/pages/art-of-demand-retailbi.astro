@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Where should I go next?",
-    a: "GunSearchEngine if you want the models. Demand Intelligence if you buy the category. GunSearchAgent if you run a site. FFLIntel if you need the three numbers kept apart.",
+    a: "GunSearchEngine if you want the models. Demand Intelligence if you buy the category. FFLIntel if you need the three numbers kept apart.",
   },
 ] as const;
 
@@ -28,10 +28,6 @@ const doors = [
   {
     href: LINKS.demandIntel,
     label: "Demand Intelligence",
-  },
-  {
-    href: LINKS.gsa,
-    label: "GunSearchAgent",
   },
   {
     href: LINKS.fflintel,
@@ -101,10 +97,8 @@ const doors = [
         the river moved.
       </p>
       <p>
-        If you run a shop,{" "}
-        <a href={LINKS.gsa} class={linkClass} {...ext}>GunSearchAgent</a> sits
-        on your site so you can see what they typed, including the guns you did
-        not have. If you make the guns,{" "}
+        If you run a shop, the GSE script adds FFL Analytics, which shows you
+        what people search for on your site. If you make the guns,{" "}
         <a href={LINKS.demandIntel} class={linkClass} {...ext}
           >Demand Intelligence</a
         >{" "}

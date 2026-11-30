@@ -1,22 +1,14 @@
 /**
  * Outbound product + social links.
- * Commercial install SERPs stay on GSA; live demand on GSE Insights.
+ * Live demand on GSE Insights.
  */
 export const LINKS = {
   home: "https://2abetsy.com",
   /** Automated demand store (this site) */
   store: "https://2abetsy.com/store",
-  gsa: "https://gunsearchagent.com",
-  gsaGa:
-    "https://gunsearchagent.com/google-analytics-alternative-for-ffls",
-  gsaDealers: "https://gunsearchagent.com/ai-for-gun-dealers",
-  gsaGunStoreAi: "https://gunsearchagent.com/gun-store-ai",
-  gsaHowTo:
-    "https://gunsearchagent.com/how-to-add-ai-search-to-your-gun-store",
-  /** My Betsy — in-store hardware (sales floor). Commercial pages on GSA. */
-  myBetsy: "https://gunsearchagent.com/my-betsy",
-  whyMyBetsy: "https://gunsearchagent.com/why-my-betsy",
   gse: "https://www.gunsearchengine.com",
+  /** GSE Dealer Program: dealers list inventory from their feed */
+  dealerProgram: "https://www.gunsearchengine.com/for-dealers/feed",
   /** Betsy Live — network demand viz (not rebuilt here) */
   betsyLive: "https://www.gunsearchengine.com/betsy-live",
   /** Shopper restock / search watches on GSE (not in-store My Betsy hardware) */

@@ -21,38 +21,6 @@ type Job = {
 
 const jobs: Job[] = [
   {
-    employer: "GunSearchAgent",
-    title: "Website Demand Analyst",
-    blurb:
-      "The free-forever Google Analytics replacement for FFL and 2A websites — what shoppers asked for, not bounce rate theater.",
-    href: LINKS.gsa,
-    hrefLabel: "gunsearchagent.com",
-    accent: "sky",
-    skills: [
-      "Observe-mode demand capture (one script, no product feed required)",
-      "Shopper intent, map, funnel, and morning brief for owners",
-      "Optional inventory agent when a feed is connected",
-      "GA alternative messaging for FFL operators",
-      "Install guides for gun store AI without splitting brand SEO",
-    ],
-  },
-  {
-    employer: "My Betsy",
-    title: "Sales Floor Host",
-    blurb:
-      "In-store hardware for walk-ins: live stock, Floor Specials, and aisle demand next to website demand. Early pilot — not a POS or 4473 system.",
-    href: LINKS.myBetsy,
-    hrefLabel: "My Betsy hardware",
-    accent: "sky",
-    skills: [
-      "Counter unit + store Wi‑Fi / QR — no app download",
-      "Live stock lookup for phones already in hands",
-      "Floor Specials and aisle-level demand signals",
-      "Pairs website demand (GSA) with floor traffic",
-      "Sales-floor UX when staff is busy",
-    ],
-  },
-  {
     employer: "GunSearchEngine",
     title: "Multi-Dealer Search Agent",
     blurb:
@@ -132,20 +100,6 @@ const jobs: Job[] = [
       "Category sponsorships and creator shelf weeks",
     ],
   },
-  {
-    employer: "Betsy Showroom",
-    title: "Store TV Host",
-    blurb:
-      "In-store TV surface on GunSearchAgent Pro: live demand and featured stock on a display. Not POS or 4473.",
-    href: LINKS.gsa,
-    hrefLabel: "GunSearchAgent Showroom",
-    accent: "sky",
-    skills: [
-      "TV-scale demand and featured SKUs",
-      "Included with GunSearchAgent Pro",
-      "Pairs website demand with the sales floor",
-    ],
-  },
 ];
 
 const coreSkills = [
@@ -153,12 +107,9 @@ const coreSkills = [
   "Lawful commerce only",
   "No refusal theater",
   "Person-first brand voice",
-  "Dealer free core (GSA)",
   "Shopper multi-dealer search (GSE)",
-  "In-store hardware (My Betsy)",
   "Public demand viz (Betsy Live)",
   "Demand Store merchandising",
-  "Showroom TV",
   "OEM Demand Intelligence",
   "Enterprise Co-Pilot (MCP)",
   "Ontology-aware product language",
@@ -184,7 +135,7 @@ const accentDot: Record<NonNullable<Job["accent"]>, string> = {
 
 <BaseLayout
   title="Resume — Betsy AI | 2aBetsy"
-  description="Betsy AI’s resume: every job she holds across GunSearchAgent, My Betsy, GunSearchEngine, Betsy Live, Demand Store, Showroom, Enterprise Co-Pilot, and Demand Intelligence — platform skills, one persona."
+  description="Betsy AI’s resume: every job she holds across GunSearchEngine, Betsy Live, Demand Store, Enterprise Co-Pilot, and Demand Intelligence — platform skills, one persona."
   path="/resume"
   ogImagePath={CANON_PATHS.headshot}
 >
@@ -206,10 +157,7 @@ const accentDot: Record<NonNullable<Job["accent"]>, string> = {
           2A Demand Intelligence · Coriolis Agency
         </p>
         <p class="max-w-xl text-sm leading-relaxed text-zinc-400">
-          One persona across the lattice: free dealer demand on{" "}
-          <a href={LINKS.gsa} class={linkClass} {...ext}>GunSearchAgent</a>,{" "}
-          <a href={LINKS.myBetsy} class={linkClass} {...ext}>My Betsy</a> on the
-          sales floor, multi-dealer search on{" "}
+          One persona across the lattice: multi-dealer search on{" "}
           <a href={LINKS.gse} class={linkClass} {...ext}>GunSearchEngine</a>,{" "}
           <a href={LINKS.betsyLive} class={linkClass} {...ext}>Betsy Live</a>{" "}
           for the public pulse, and{" "}
@@ -368,8 +316,7 @@ const accentDot: Record<NonNullable<Job["accent"]>, string> = {
       <CtaRow />
     </div>
     <p class="mt-6 text-xs text-zinc-600">
-      Product deep-dives and install SERPs stay on GunSearchAgent and
-      GunSearchEngine. This page is the brand résumé — hire her via the right
+      Product deep-dives stay on GunSearchEngine. This page is the brand résumé — hire her via the right
       door on{" "}
       <a href={withBase("start")} class="text-sky-500 hover:underline">Start</a
       >.
